@@ -1,0 +1,31 @@
+#backlight-slider slider {
+    min-height: 0px;
+    min-width: 0px;
+    opacity: 0;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+#backlight-slider trough {
+    min-height: 80px;
+    min-width: 10px;
+    border-radius: 5px;
+    background-color: black;
+}
+#backlight-slider highlight {
+    min-width: 10px;
+    border-radius: 5px;
+    background-color: red;
+}
+
+
+
+    #taskbar
+    #taskbar button
+    #taskbar button.active
+    #taskbar button.minimized
+    #taskbar button.maximized
+    #taskbar button.fullscreen
+    #taskbar.empty
+
+
